@@ -1,57 +1,57 @@
 {
   "schema": 1,
   "channel": "release",
-  "code": 646,
-  "name": "6.4.4-testing",
+  "code": 656,
+  "name": "6.4.5-testing",
   "desc": "Testing build",
-  "commit": "b14e0d5e7b50a8e56286f4c7a5afd5ce393a5469",
+  "commit": "4e2aaa3269510c5c6084f61e39cc37d64659bc20",
   "artifacts": [
     {
       "mode": "mobile",
       "abi": "arm64_v8a",
-      "packageName": "com.fongmi.android.tv",
-      "url": "https://github.com/3togo/TV-updates/releases/download/testing-646-release-20260917b14e/mobile-arm64_v8a-20260917b14e.apk",
-      "sha256": "139f88ba8d198d0c78d3ca12f9e5c9cfa8bbd65cfcee286ca18489cf04f0d251",
+      "packageName": "com.wuming.android.tv",
+      "url": "https://github.com/3togo/TV-updates/releases/download/testing-656-release-202610094e2a/mobile-arm64_v8a-202610094e2a.apk",
+      "sha256": "b2b919b589425615273c1b4e8af7b63fa0e45f3bc2b24d804ce70495886cdc35",
       "certificateSha256": "43835468ebb93b20aa34c1fc12775583f1b6b6280ff87826b0ef6b1425a1795b"
     },
     {
       "mode": "mobile",
       "abi": "armeabi_v7a",
-      "packageName": "com.fongmi.android.tv",
-      "url": "https://github.com/3togo/TV-updates/releases/download/testing-646-release-20260917b14e/mobile-armeabi_v7a-20260917b14e.apk",
-      "sha256": "84fcc14eba31202afd60c48caed714e1befc6592988dfa8539c794b27d7a2e4d",
+      "packageName": "com.wuming.android.tv",
+      "url": "https://github.com/3togo/TV-updates/releases/download/testing-656-release-202610094e2a/mobile-armeabi_v7a-202610094e2a.apk",
+      "sha256": "052c349ffc4c86fa12bfe5603d7e76e14139580d1a26e82c9c73c8fe848451e1",
       "certificateSha256": "43835468ebb93b20aa34c1fc12775583f1b6b6280ff87826b0ef6b1425a1795b"
     },
     {
       "mode": "leanback",
       "abi": "arm64_v8a",
-      "packageName": "com.fongmi.android.tv",
-      "url": "https://github.com/3togo/TV-updates/releases/download/testing-646-release-20260917b14e/leanback-arm64_v8a-20260917b14e.apk",
-      "sha256": "9c34953f8d59acd3f6a52703e12cc8b87a893cf15ef927344a85302795551869",
+      "packageName": "com.wuming.android.tv",
+      "url": "https://github.com/3togo/TV-updates/releases/download/testing-656-release-202610094e2a/leanback-arm64_v8a-202610094e2a.apk",
+      "sha256": "37528369956c2b2cf01045aaa3b001cd921d507d2182a8b7d341834715855231",
       "certificateSha256": "43835468ebb93b20aa34c1fc12775583f1b6b6280ff87826b0ef6b1425a1795b"
     },
     {
       "mode": "leanback",
       "abi": "armeabi_v7a",
-      "packageName": "com.fongmi.android.tv",
-      "url": "https://github.com/3togo/TV-updates/releases/download/testing-646-release-20260917b14e/leanback-armeabi_v7a-20260917b14e.apk",
-      "sha256": "d7a5accbd8c459eb6315deb9bb4b94956bc8a58f1064366355ac1708709165c1",
+      "packageName": "com.wuming.android.tv",
+      "url": "https://github.com/3togo/TV-updates/releases/download/testing-656-release-202610094e2a/leanback-armeabi_v7a-202610094e2a.apk",
+      "sha256": "78acc279ae3a0d7a887dd8861ec32a659e31d9bfc47eadc0c1931e0d44c2b5fc",
       "certificateSha256": "43835468ebb93b20aa34c1fc12775583f1b6b6280ff87826b0ef6b1425a1795b"
     },
     {
       "mode": "leanback_lite",
       "abi": "arm64_v8a",
-      "packageName": "com.fongmi.android.tv",
-      "url": "https://github.com/3togo/TV-updates/releases/download/testing-646-release-20260917b14e/leanback_lite-arm64_v8a-20260917b14e.apk",
-      "sha256": "f87a11da0da1b63b9b27f32733c730a47da3078bb0fc202ec11311db22533f78",
+      "packageName": "com.wuming.android.tv",
+      "url": "https://github.com/3togo/TV-updates/releases/download/testing-656-release-202610094e2a/leanback_lite-arm64_v8a-202610094e2a.apk",
+      "sha256": "583b353db0c24401e74b2469cd939a446a2caace8df42ec6f73c25edb2795f49",
       "certificateSha256": "43835468ebb93b20aa34c1fc12775583f1b6b6280ff87826b0ef6b1425a1795b"
     },
     {
       "mode": "leanback_lite",
       "abi": "armeabi_v7a",
-      "packageName": "com.fongmi.android.tv",
-      "url": "https://github.com/3togo/TV-updates/releases/download/testing-646-release-20260917b14e/leanback_lite-armeabi_v7a-20260917b14e.apk",
-      "sha256": "1f1ac4822698e5a4a7e8bec3b8d2b5e58d6b7903e90202d3e688c896836c9030",
+      "packageName": "com.wuming.android.tv",
+      "url": "https://github.com/3togo/TV-updates/releases/download/testing-656-release-202610094e2a/leanback_lite-armeabi_v7a-202610094e2a.apk",
+      "sha256": "d87eb2ae1266a843baed2fa5e272e47e373ebab7cd3b41c2cc55555a74c59e2a",
       "certificateSha256": "43835468ebb93b20aa34c1fc12775583f1b6b6280ff87826b0ef6b1425a1795b"
     }
   ]
