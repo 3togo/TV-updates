@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "channel": "verification",
-  "code": 674,
-  "name": "6.4.5 Private Player Preview 674",
-  "desc": "Restores the private bird artwork and decodes AC-3 to stereo PCM on the Q601B TV box.",
-  "commit": "4316987bc2316114bfc4a3efda371f80a07b00ee",
+  "code": 675,
+  "name": "6.4.5 Private Player Preview 675",
+  "desc": "Choose Gitee or GitHub for player updates, or download in the background. Slow GitHub downloads can switch early to Gitee when it is available.",
+  "commit": "6a3610429e92a1f420203fdbd558fc20949676a1",
   "artifacts": [
     {
       "mode": "leanback",
       "abi": "armeabi_v7a",
       "packageName": "com.wuming.android.tv.privateedition.verification",
-      "sha256": "ef6598feae8e8205f3c978681eda3a94f018d8f77601e8a2d990aa5b19d47191",
+      "sha256": "51a5544795da308d7f5f9776df8347a9c5720522a8dec1740e4f28dd9e90697a",
       "certificateSha256": "43835468ebb93b20aa34c1fc12775583f1b6b6280ff87826b0ef6b1425a1795b",
-      "url": "https://gitee.com/freetogo/TV-updates/releases/download/v6.4.5-player-preview.674/legacy-private-leanback-armeabi_v7a-202612244316.apk",
+      "url": "https://gitee.com/freetogo/TV-updates/releases/download/v6.4.5-player-preview.675/legacy-private-leanback-armeabi_v7a-202612246a36.apk",
       "mirrors": [
-        "https://github.com/3togo/wuming-player/releases/download/v6.4.5-player-preview.674/legacy-private-leanback-armeabi_v7a-202612244316.apk"
+        "https://github.com/3togo/wuming-player/releases/download/v6.4.5-player-preview.675/legacy-private-leanback-armeabi_v7a-202612246a36.apk"
       ]
     }
   ]
