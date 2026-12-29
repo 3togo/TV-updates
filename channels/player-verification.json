@@ -1,22 +1,22 @@
 {
   "schema": 1,
   "channel": "verification",
-  "code": 683,
-  "name": "6.4.5 Private Player Preview 683",
-  "desc": "Independent player, SDK and catalog checks. Save the encrypted catalog ZIP from Settings. Clearer Chinese import and restore controls.",
-  "commit": "b581e09cab4f4822e5263bb116a041d1566ad488",
+  "code": 684,
+  "name": "6.4.5 Private Player Preview 684",
+  "desc": "Fixes installer access to future TV updates. If the older player reports a parsing error, open the signed APK from Downloads to update in place.",
+  "commit": "2edccb1d84e358a81c920f80b5dde2fad1bb32d4",
   "artifacts": [
     {
       "mode": "leanback",
       "abi": "armeabi_v7a",
       "packageName": "com.wuming.android.tv.privateedition.verification",
-      "sha256": "0d84c68889c6c13c86a5f1aa092c17405418b77dfe557356be06b92d3e2a4489",
+      "sha256": "f60a8adb5e5a8bceb441c27d79fd706767ce61a3e1400bb1e4bade06a0a8d01f",
       "certificateSha256": "43835468ebb93b20aa34c1fc12775583f1b6b6280ff87826b0ef6b1425a1795b",
-      "url": "https://github.com/3togo/wuming-player/releases/download/v6.4.5-player-preview.683/legacy-private-leanback-armeabi_v7a-20261229b581.apk",
+      "url": "https://github.com/3togo/wuming-player/releases/download/v6.4.5-player-preview.684/legacy-private-leanback-armeabi_v7a-202612292edc.apk",
       "mirrors": [
-        "https://github.com/3togo/TV-updates/releases/download/v6.4.5-player-preview.683/legacy-private-leanback-armeabi_v7a-20261229b581.apk"
+        "https://github.com/3togo/TV-updates/releases/download/v6.4.5-player-preview.684/legacy-private-leanback-armeabi_v7a-202612292edc.apk"
       ],
-      "size": 47943939
+      "size": 47943987
     }
   ]
 }
