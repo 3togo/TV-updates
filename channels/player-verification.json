@@ -1,22 +1,32 @@
 {
   "schema": 1,
   "channel": "verification",
-  "code": 684,
-  "name": "6.4.5 Private Player Preview 684",
-  "desc": "Fixes installer access to future TV updates. If the older player reports a parsing error, open the signed APK from Downloads to update in place.",
-  "commit": "2edccb1d84e358a81c920f80b5dde2fad1bb32d4",
+  "code": 685,
+  "name": "6.4.5 Private Player Preview 685",
+  "desc": "Adds smaller downloads for future player updates with automatic full APK fallback.",
+  "commit": "f41ff070ef4fb2e2b572656805d9733fdfbf8d99",
   "artifacts": [
     {
       "mode": "leanback",
       "abi": "armeabi_v7a",
       "packageName": "com.wuming.android.tv.privateedition.verification",
-      "sha256": "f60a8adb5e5a8bceb441c27d79fd706767ce61a3e1400bb1e4bade06a0a8d01f",
+      "sha256": "d714deb69bc20a0733205366b19330358dc0ca450ac8ee97e41faad687334117",
       "certificateSha256": "43835468ebb93b20aa34c1fc12775583f1b6b6280ff87826b0ef6b1425a1795b",
-      "url": "https://github.com/3togo/wuming-player/releases/download/v6.4.5-player-preview.684/legacy-private-leanback-armeabi_v7a-202612292edc.apk",
+      "url": "https://github.com/3togo/wuming-player/releases/download/v6.4.5-player-preview.685/legacy-private-leanback-armeabi_v7a-20261229f41f.apk",
       "mirrors": [
-        "https://github.com/3togo/TV-updates/releases/download/v6.4.5-player-preview.684/legacy-private-leanback-armeabi_v7a-202612292edc.apk"
+        "https://github.com/3togo/TV-updates/releases/download/v6.4.5-player-preview.685/legacy-private-leanback-armeabi_v7a-20261229f41f.apk"
       ],
-      "size": 47943987
+      "size": 47943987,
+      "delta": {
+        "format": 1,
+        "baseSha256": "f60a8adb5e5a8bceb441c27d79fd706767ce61a3e1400bb1e4bade06a0a8d01f",
+        "sha256": "400492064f4d8f2b33981e065ccb1dea006019035f4a52ebe3f71341ab4de55f",
+        "size": 1514780,
+        "url": "https://github.com/3togo/wuming-player/releases/download/v6.4.5-player-preview.685/player-684-to-685.wmd",
+        "mirrors": [
+          "https://github.com/3togo/TV-updates/releases/download/v6.4.5-player-preview.685/player-684-to-685.wmd"
+        ]
+      }
     }
   ]
 }
