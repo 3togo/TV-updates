@@ -1,30 +1,30 @@
 {
   "schema": 1,
   "channel": "verification",
-  "code": 693,
-  "commit": "2a29aa4004d7baecc780d94f7479a3a99219f5bb",
-  "name": "6.4.5 Private Player Preview 693",
-  "desc": "從 692 版更新約需下載 1.99 MB。若增量更新失敗，將自動下載完整安裝檔。",
+  "code": 694,
+  "commit": "e2add01c7cc47a742b17a574cda2aa6b00f30ee7",
+  "name": "6.4.5 Private Player Preview 694",
+  "desc": "從 693 版更新約需下載 2.60 MB。若增量更新失敗，將自動下載完整安裝檔。",
   "artifacts": [
     {
       "packageName": "com.wuming.android.tv.privateedition.verification",
       "mode": "leanback",
       "abi": "armeabi_v7a",
       "certificateSha256": "43835468ebb93b20aa34c1fc12775583f1b6b6280ff87826b0ef6b1425a1795b",
-      "url": "https://github.com/3togo/wuming-player/releases/download/v6.4.5-player-preview.693/legacy-private-leanback-armeabi_v7a-202612292a29-693.apk",
+      "url": "https://github.com/3togo/wuming-player/releases/download/v6.4.5-player-preview.694/legacy-private-leanback-armeabi_v7a-20261231e2ad-694.apk",
       "mirrors": [
-        "https://github.com/3togo/TV-updates/releases/download/v6.4.5-player-preview.693/legacy-private-leanback-armeabi_v7a-202612292a29-693.apk"
+        "https://github.com/3togo/TV-updates/releases/download/v6.4.5-player-preview.694/legacy-private-leanback-armeabi_v7a-20261231e2ad-694.apk"
       ],
-      "size": 48002464,
-      "sha256": "d78b16107811a8548c1bb448573afb701fa56c9545c01d0a58b381b3513fdd2a",
+      "size": 48010334,
+      "sha256": "6122d1bb1850046951d69f6e7e291f35b0ec257c6f7e3f54251597c8baff5fd9",
       "delta": {
         "format": 1,
-        "baseSha256": "db3e5c96ace16de50cf4a62e58b092cbc3bb7eb97d111471192e00ab88d09632",
-        "sha256": "6db80e6bdb3d5d5b3a0ce61be78cd24b393c5482ec74e3a8f70af6ef59e504fa",
-        "size": 1987617,
-        "url": "https://github.com/3togo/wuming-player/releases/download/v6.4.5-player-preview.693/legacy-private-leanback-armeabi_v7a-202612292a29-693-from-692.wmd",
+        "baseSha256": "d78b16107811a8548c1bb448573afb701fa56c9545c01d0a58b381b3513fdd2a",
+        "sha256": "0c9ee2cb96cb594db8646525ec883f083fcc371256d2f5d53f27273f3b9e9b54",
+        "size": 2598587,
+        "url": "https://github.com/3togo/wuming-player/releases/download/v6.4.5-player-preview.694/legacy-private-leanback-armeabi_v7a-20261231e2ad-694-from-693.wmd",
         "mirrors": [
-          "https://github.com/3togo/TV-updates/releases/download/v6.4.5-player-preview.693/legacy-private-leanback-armeabi_v7a-202612292a29-693-from-692.wmd"
+          "https://github.com/3togo/TV-updates/releases/download/v6.4.5-player-preview.694/legacy-private-leanback-armeabi_v7a-20261231e2ad-694-from-693.wmd"
         ]
       }
     }
